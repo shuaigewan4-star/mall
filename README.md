@@ -25,7 +25,7 @@
 
 ## 1. Kubernetes 集群搭建
 
-在单物理机环境中完成 Kubernetes 集群部署：
+在PVE环境中完成 Kubernetes 集群部署：
 
 * Linux 基础环境配置
 * Docker 容器运行环境
