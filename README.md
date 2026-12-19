@@ -1,6 +1,6 @@
 # Mall 云原生 DevOps 实践项目
 
-> 基于开源 Mall 电商系统，在个人搭建的单物理机 Kubernetes 集群环境中完成云原生改造与 DevOps 全流程实践。
+> 基于开源 Mall 电商系统，使用 Proxmox VE 搭建本地虚拟化环境，通过 Linux 虚拟机部署 Kubernetes 集群，并在此基础上完成 Mall 电商平台容器化部署、CI/CD 自动化发布、监控及日志管理等实践。
 
 [![Kubernetes](https://img.shields.io/badge/Kubernetes-1.35.x-blue)]()
 [![Docker](https://img.shields.io/badge/Docker-29.x-blue)]()
@@ -15,7 +15,7 @@
 
 # 一、项目简介
 
-本项目基于开源 Mall 电商业务系统，在单物理机环境中自主搭建 Kubernetes 集群，并在此基础上完成商城系统容器化改造、Kubernetes 部署以及 DevOps 自动化实践。
+本项目基于开源 Mall 电商业务系统，使用 Proxmox VE 搭建本地虚拟化环境，通过 Linux 虚拟机部署 Kubernetes 集群，并在此基础上完成商城系统容器化改造、Kubernetes 部署以及 DevOps 自动化实践。
 
 项目从基础 Kubernetes 环境建设开始，覆盖容器运行环境、集群搭建、应用部署、服务访问、持久化存储、监控、日志以及 CI/CD 自动化交付等完整流程。
 
@@ -200,7 +200,7 @@ Jenkins CI/CD 自动发布
 
 ## 2.1 整体架构概览
 
-本项目基于单物理机环境搭建 Kubernetes 集群，并在 Kubernetes 平台中部署 Mall 电商系统及相关基础组件。
+本项目基于 Proxmox VE 搭建本地虚拟化环境，通过 Linux 虚拟机部署 Kubernetes 集群，并在 Kubernetes 平台中部署 Mall 电商系统及相关基础组件。
 
 整体架构围绕：
 
